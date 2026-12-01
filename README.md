@@ -972,6 +972,7 @@ metadata in media files, including video, audio, and photo formats
 * [Migrant](https://github.com/antmicro/Migrant) - Fast and flexible serialization framework usable on undecorated classes.
 * [ObjectDumper.NET](https://github.com/thomasgalliker/ObjectDumper) - Serializes in-memory object to C# code.
 * [FluentSerializer](https://github.com/Marvin-Brouwer/FluentSerializer#readme) - A profile-based Serializer for multiple data-formats.
+* [AvroConvert](https://github.com/AdrianStrugala/AvroConvert) - Apache Avro serializer for .NET. C# objects to Avro and back without code generation, with Kafka Schema Registry support. **[$][Free for non-commercial use and small businesses]**
 
 ## SMS and Phone calls
 
