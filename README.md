@@ -225,7 +225,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [Megabit.Blazorise](https://github.com/Megabit/Blazorise) - Blazorise is a component library built on top of Blazor and CSS frameworks like Bootstrap, Bulma and Material. Very easy to use.
 * [blazork8s](https://github.com/weibaohui/blazork8s) - k8s management ui in blazor and .NET Core.
 * [MudBlazor](https://github.com/MudBlazor/MudBlazor) - A Material Design framework for Blazor, allowing .NET developers to quickly build web apps, with extensive documentation and examples.
-* [Syncfusion Toolkit for Blazor](https://www.syncfusion.com/blazor-toolkit) - Free, open-source (MIT) set of 17 Blazor UI components, including charts, date pickers, dialog and file upload.
+* [Syncfusion Toolkit for Blazor](https://www.syncfusion.com/blazor-toolkit) - Free, open-source (MIT) Blazor UI components, including charts, date pickers, dialog and file upload.
 
 ## Blockchain
 
@@ -566,7 +566,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [MaterialDesignInXamlToolkit](http://materialdesigninxaml.net/) - Toolkit for creating Material Design styled WPF apps
 * [UWP Community Toolkit](https://github.com/windows-toolkit/WindowsCommunityToolkit) - The UWP Community Toolkit is a collection of helper functions, custom controls, and app services. It simplifies and demonstrates common developer tasks building UWP apps for Windows 10.
 * [Empty Keys UI](https://www.emptykeys.com/ui_library/) - Multi-platform and multi-engine XAML based user interface library **[Free][Proprietary]**
-* [Syncfusion Toolkit for .NET MAUI](https://www.syncfusion.com/net-maui-toolkit) - Free, open-source (MIT) collection of 30+ .NET MAUI controls for Android, iOS, macOS and Windows.
+* [Syncfusion Toolkit for .NET MAUI](https://www.syncfusion.com/net-maui-toolkit) - Free, open-source (MIT) .NET MAUI controls for Android, iOS, macOS and Windows.
 
 ### GUI - other
 
@@ -821,9 +821,9 @@ metadata in media files, including video, audio, and photo formats
 * [MiniExcel](https://github.com/shps951023/MiniExcel) - A micro Excel helper avoids OOM and high performance to create/mapping/template-fill-data.
 * [MatchFlow](https://github.com/datpham0412/invoice-processor) - Web-based invoice reconciliation platform with OCR extraction and automated purchase order matching using ASP.NET Core and Azure Form Recognizer.
 * [Toxy](https://github.com/nissl-lab/toxy) - .NET text extraction framework supports a few file formats
-* [Syncfusion .NET Word Framework](https://www.syncfusion.com/document-processing/word-framework/net) - A high-performance .NET Word framework without Microsoft Office or interop dependencies. Create, read, and edit Word documents seamlessly. Utilize advanced editor components for easy viewing, editing, and printing. Effortlessly convert Word documents to PDF, HTML, RTF, ODT, and EPUB formats with powerful conversion APIs. **[$]** **[[Free for Individuals and Small Businesses](https://www.syncfusion.com/products/communitylicense)]**
-* [Syncfusion .NET Excel Framework](https://www.syncfusion.com/document-processing/excel-framework/net) - A high-performance .NET Excel framework without Microsoft Office or interop dependencies. Create, read, and edit Excel documents seamlessly. Utilize Spreadsheet controls for creating, editing, and viewing easily. Effortlessly convert Excel files to PDF, images, and more with powerful conversion APIs. **[$]** **[[Free for Individuals and Small Businesses](https://www.syncfusion.com/products/communitylicense)]**
-* [Syncfusion .NET PowerPoint Framework](https://www.syncfusion.com/document-processing/powerpoint-framework/net) - A high-performance .NET PowerPoint framework without Microsoft Office or interop dependencies. Create, read, and edit PowerPoint files seamlessly. Effortlessly convert PowerPoint files to PDFs and images with powerful conversion APIs. **[$]** **[[Free for Individuals and Small Businesses](https://www.syncfusion.com/products/communitylicense)]**
+* [Syncfusion Word Framework](https://www.syncfusion.com/document-sdk/net-word-library) - Library to create, read, edit and convert Word documents (to PDF, HTML, RTF, ODT, EPUB, Markdown, text and images) without Microsoft Office or interop dependencies. **[$]** **[[Free for Individuals and Small Businesses](https://www.syncfusion.com/products/communitylicense)]**
+* [Syncfusion Excel Framework](https://www.syncfusion.com/document-sdk/net-excel-library) - Library to create, read, edit and convert Excel files (to PDF, images, HTML, ODS, CSV, JSON and Markdown) without Microsoft Office or interop dependencies. **[$]** **[[Free for Individuals and Small Businesses](https://www.syncfusion.com/products/communitylicense)]**
+* [Syncfusion PowerPoint Framework](https://www.syncfusion.com/document-sdk/net-powerpoint-library) - Library to create, read, edit and convert PowerPoint files (to PDF, images and Markdown) without Microsoft Office or interop dependencies. **[$]** **[[Free for Individuals and Small Businesses](https://www.syncfusion.com/products/communitylicense)]**
 
 ## OpenAI
 
@@ -871,7 +871,7 @@ metadata in media files, including video, audio, and photo formats
 * [QuestPDF](https://www.questpdf.com/) - QuestPDF is a modern and battle-tested library that can help you with generating PDF documents by offering friendly, discoverable and predictable C# fluent API. **[Source Available]** **[Free for OSS]**
 * [Kevsoft.PDFtk](https://github.com/kevbite/Kevsoft.PDFtk) - A wrapper to drive the awesome pdftk binary, which can fill PDF forms, get field information, concatenate multiple documents or pages, split documents, add or replace stamps, and can attach files to or download files from pages.
 * [IronPDF](https://ironpdf.com/)  - High-performance C# PDF library with compatibility for various .NET versions, HTML to PDF conversion, content page conversion, file format support (e.g., DOCX, RTF, MD), responsive layouts, and robust PDF capabilities features ranging from compability, generating PDFs, formatting PDFs, and editing PDFs. **[$]** **[Free trial available]**
-* [Syncfusion .NET PDF Framework](https://www.syncfusion.com/document-processing/pdf-framework/net)  - A high-performance .NET PDF framework with no Adobe dependencies. Create, read, and edit PDF files seamlessly. Utilize PDF viewer controls for easy viewing, reviewing, and printing. Effortlessly convert HTML, Word, Excel, PowerPoint files, and images to PDF with powerful conversion APIs. **[$]** **[[Free for Individuals and Small Businesses](https://www.syncfusion.com/products/communitylicense)]**
+* [Syncfusion PDF Framework](https://www.syncfusion.com/document-sdk/net-pdf-library) - Library to create, read and edit PDF files and convert HTML, Word, Excel, PowerPoint, XPS and images to PDF, with no Adobe dependencies. **[$]** **[[Free for Individuals and Small Businesses](https://www.syncfusion.com/products/communitylicense)]**
 
 ## Profiler
 
