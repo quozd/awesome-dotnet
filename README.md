@@ -903,6 +903,7 @@ metadata in media files, including video, audio, and photo formats
 * [Warewolf ESB](https://github.com/Warewolf-ESB/Warewolf) - An easy to use service bus and microservices platform. Easily build applications and services in a visual IDE.
 * [Confluent's .NET Client](https://github.com/confluentinc/confluent-kafka-dotnet) - Confluent's .NET Client for Apache Kafka.
 * [Streamiz](https://github.com/LGouellec/streamiz) - a .NET Stream Processing Library for Apache Kafka.
+* [Open.ChannelExtensions.Kafka](https://github.com/Open-NET-Libraries/Open.ChannelExtensions.Kafka) - Consume a Kafka topic as a ChannelReader or IAsyncEnumerable with back-pressure, keep a consumer running through failures, and share one producer that rebuilds itself after a fatal error. Built on Confluent's .NET Client.
 * [Foundatio](https://github.com/FoundatioFx/Foundatio#queues) - A common interface with in-memory, Redis and Azure implementations.
 * [Brighter](https://github.com/BrighterCommand/Brighter) - Command Dispatcher, Processor, and Distributed Task Queue https://www.goparamore.io/
 * [Silverback](https://silverback-messaging.net) - A simple but feature-rich message bus for .NET core (supports Kafka, RabbitMQ and MQTT).
