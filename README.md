@@ -418,6 +418,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 ## Desktop
 
 * [Sucrose Wallpaper Engine](https://github.com/Taiizor/Sucrose) - Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.
+* [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake) - Really powers off a laptop's internal display while the machine keeps running at full speed, so overnight jobs are not interrupted; any key wakes it and it never locks the screen.
 
 ## Distributed Computing
 
