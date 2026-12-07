@@ -225,7 +225,6 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [Megabit.Blazorise](https://github.com/Megabit/Blazorise) - Blazorise is a component library built on top of Blazor and CSS frameworks like Bootstrap, Bulma and Material. Very easy to use.
 * [blazork8s](https://github.com/weibaohui/blazork8s) - k8s management ui in blazor and .NET Core.
 * [MudBlazor](https://github.com/MudBlazor/MudBlazor) - A Material Design framework for Blazor, allowing .NET developers to quickly build web apps, with extensive documentation and examples.
-* [Syncfusion Toolkit for Blazor](https://www.syncfusion.com/blazor-toolkit) - Free, open-source (MIT) Blazor UI components, including charts, date pickers, dialog and file upload.
 
 ## Blockchain
 
@@ -566,7 +565,6 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [MaterialDesignInXamlToolkit](http://materialdesigninxaml.net/) - Toolkit for creating Material Design styled WPF apps
 * [UWP Community Toolkit](https://github.com/windows-toolkit/WindowsCommunityToolkit) - The UWP Community Toolkit is a collection of helper functions, custom controls, and app services. It simplifies and demonstrates common developer tasks building UWP apps for Windows 10.
 * [Empty Keys UI](https://www.emptykeys.com/ui_library/) - Multi-platform and multi-engine XAML based user interface library **[Free][Proprietary]**
-* [Syncfusion Toolkit for .NET MAUI](https://www.syncfusion.com/net-maui-toolkit) - Free, open-source (MIT) .NET MAUI controls for Android, iOS, macOS and Windows.
 
 ### GUI - other
 
