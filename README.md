@@ -565,6 +565,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [MaterialDesignInXamlToolkit](http://materialdesigninxaml.net/) - Toolkit for creating Material Design styled WPF apps
 * [UWP Community Toolkit](https://github.com/windows-toolkit/WindowsCommunityToolkit) - The UWP Community Toolkit is a collection of helper functions, custom controls, and app services. It simplifies and demonstrates common developer tasks building UWP apps for Windows 10.
 * [Empty Keys UI](https://www.emptykeys.com/ui_library/) - Multi-platform and multi-engine XAML based user interface library **[Free][Proprietary]**
+* [Syncfusion Toolkit for .NET MAUI](https://www.syncfusion.com/net-maui-toolkit) - Free, open-source (MIT) .NET MAUI controls for Android, iOS, macOS and Windows.
 
 ### GUI - other
 
