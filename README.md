@@ -918,7 +918,7 @@ metadata in media files, including video, audio, and photo formats
 
 * [Rx.NET](https://github.com/dotnet/reactive) - The Reactive Extensions (Rx) is a library for composing asynchronous and event-based programs using observable sequences and LINQ-style query operators
 * [Dynamic Data](https://github.com/reactivemarbles/DynamicData) - Reactive Extensions (Rx) for collections
-* [Open.ChannelExtensions](https://github.com/Open-NET-Libraries/Open.ChannelExtensions) - Extension methods for System.Threading.Channels: read, write, pipe, filter, batch and join channels with one call each, with concurrency limits, bounded buffers, and completion and errors passed down the pipeline.
+* [Open.ChannelExtensions](https://github.com/Open-NET-Libraries/Open.ChannelExtensions) - Extension methods for System.Threading.Channels: read, write, pipe, filter, batch items into groups and join groups back into items, and merge several channels into one, each with one call, with concurrency limits, bounded buffers, and completion and errors passed down the pipeline.
 
 ## Real-time Communications
 
