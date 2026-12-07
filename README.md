@@ -972,6 +972,7 @@ metadata in media files, including video, audio, and photo formats
 * [Migrant](https://github.com/antmicro/Migrant) - Fast and flexible serialization framework usable on undecorated classes.
 * [ObjectDumper.NET](https://github.com/thomasgalliker/ObjectDumper) - Serializes in-memory object to C# code.
 * [FluentSerializer](https://github.com/Marvin-Brouwer/FluentSerializer#readme) - A profile-based Serializer for multiple data-formats.
+* [JsonSlim](https://github.com/israellot/JsonSlim) - Source-generated JSON deserialization for .NET 10 and Native AOT with selective field extraction and zero managed allocations for supported workloads.
 
 ## SMS and Phone calls
 
