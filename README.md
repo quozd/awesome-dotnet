@@ -7,7 +7,6 @@
 A collection of awesome .NET libraries, tools, frameworks, and software.
 
 Inspired by [awesome-ruby](https://github.com/markets/awesome-ruby), [awesome-php](https://github.com/ziadoz/awesome-php), [awesome-python](https://github.com/vinta/awesome-python), [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) and [ruby-bookmarks](https://github.com/dreikanter/ruby-bookmarks).
-
 Contributions are always welcome! Please take a look at the [contribution guidelines and quality standard](https://github.com/quozd/awesome-dotnet/blob/master/CONTRIBUTING.md) pages first. We accept proprietary and commercial software too.
 
 Thanks to all [contributors](https://github.com/quozd/awesome-dotnet/graphs/contributors), you're awesome and wouldn't be possible without you! The goal is to build a categorized community-driven collection of very well-known resources.
@@ -553,7 +552,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [Lara](https://github.com/integrativesoft/lara) - Lara Web Engine is a library for developing Web user interfaces in C# - (Blazor Server-Side Alternative)
 * [Neutronium](https://github.com/NeutroniumCore/Neutronium) - Build .NET desktop applications using HTML, CSS, javascript and MVVM bindings such as with WPF.
 * [photino.NET](https://github.com/tryphotino/photino.NET) - Photino is a lightweight open-source framework for building native, cross-platform desktop applications with Web UI technology.
-* [eQuantic.UI](https://github.com/eQuantic/equantic-ui) - Write UI components once in C#: compiled to JavaScript for the web, with no WebAssembly, and drawn by its own GPU engine on macOS, iOS, Android and Windows.
+* [eQuantic.UI](https://github.com/eQuantic/equantic-ui) - Write UI components once in C#: real DOM/JavaScript on the web (no WASM), GPU pixels natively via Photon on Metal/Vulkan (no WebView/Skia), email-safe HTML from the same tree. Development preview, MIT.
   
 ### GUI - Themed Control Toolkits
 
