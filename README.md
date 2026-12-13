@@ -353,6 +353,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 ## Cryptography
 
 * [BouncyCastle](https://bouncycastle.org/) - Together with the .Net System.Security.Cryptography, the reference implementation for cryptographic algorithms on the CLR.
+* [DataFence.OutputGuard](https://github.com) - Free deterministic .NET 8/10 component for validating LLM outputs, redacting PII, and blocking prompt leaks.
 * [NaCl.Core](https://github.com/daviddesmet/NaCl.Core) - A managed-only cryptography library for .NET which provides modern cryptographic primitives.
 * [Paseto.Core](https://github.com/daviddesmet/paseto-dotnet) - A Paseto (Platform-Agnostic Security Tokens) implementation for .NET
 * [Pkcs11Interop](https://github.com/Pkcs11Interop/Pkcs11Interop) - Managed .NET wrapper for unmanaged PKCS#11 libraries that provide access to the cryptographic hardware
