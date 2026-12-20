@@ -1038,6 +1038,7 @@ metadata in media files, including video, audio, and photo formats
 * [NotoriousTest](https://github.com/Notorious-Coding/Notorious-Test) - A lightweight .NET framework that makes integration tests fully isolated by orchestrating reusable infrastructures and environments, auto-resetting between tests. TestContainers and SQL Server built-in support. Based on XUnit.
 ## Tools
 
+* [Cleanup Studio](https://github.com/youuma1/cleanup-studio) - Portable Windows 10/11 disk usage and local AI model analyzer built with .NET 10, Svelte 5, and WebView2, featuring reversible quarantine, shared-blob tracking, and a read-only CLI.
 * [Downloader](https://github.com/bezzad/Downloader) - Fast and reliable multipart downloader with asynchronous progress events for .NET applications.
 * [Fiddler](https://www.telerik.com/fiddler) -  The free web debugging proxy for any browser, system or platform **[Proprietary]** **[$]** **[Free Trial available]**
 * [Open Live Writer](https://github.com/OpenLiveWriter/OpenLiveWriter) - Blog writer which integrated with WordPress, Blogger, et. al. Open Live Writer makes it easy to write, preview, and post to your blog.
