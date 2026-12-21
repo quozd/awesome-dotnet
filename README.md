@@ -953,11 +953,13 @@ metadata in media files, including video, audio, and photo formats
 * [Elasticsearch .NET](https://github.com/elastic/elasticsearch-net) - Elasticsearch.Net & NEST
 * [SolrNet](https://github.com/SolrNet/SolrNet) - Solr client for .NET
 * [Lucene.net](https://lucenenet.apache.org/) - Lucene.Net is a port of the Lucene search engine library, written in C# and targeted at .NET runtime users
+* [Indx](https://github.com/indxSearch/Indx) - Self-hosted search server on ASP.NET Core with typo tolerance, search as you type, filters, facets and vector search, an HTTP API and a web console. Source available, free to self-host. **[Proprietary]** **[Free]**
 
 **Embedded Search Libraries** - like lucene, but easier to use.  
   * [Lunr-Core](https://github.com/bleroy/lunr-core) - Lunr-core is a small, full text search library for use in small applications. It's a .NET port of LUNR.js. 
   * [hOOt](https://github.com/mgholam/hOOt) - Smallest full text search engine (lucene replacement). built from scratch using inverted Roaring bitmap index, highly compact storage, operating in database and document modes 
   * [ZoneTree.FullTextSearch](https://github.com/koculu/ZoneTree.FullTextSearch) - efficient full-text search library. extends ZoneTree. It is fast, embedded search engine suitable for applications that require high performance and do not rely on external databases. 
+  * [Indx Core](https://www.nuget.org/packages/Indx) - Embedded full-text search engine with typo tolerance, search as you type, filters, facets and vector search. Free for production use. **[Proprietary]** **[Free]**
 
 ## Serialization
 
