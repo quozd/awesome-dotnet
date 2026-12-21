@@ -683,6 +683,7 @@ the Python world. It uses the Pyro protocol to call methods on remote objects.
 * [BugSnag](https://docs.bugsnag.com/platforms/dotnet/) - Logs errors. Includes useful diagnostic info like stack trace, session, release, etc. Has a free tier. **[Free for OSS][$]**
 * [ZeroLog](https://github.com/Abc-Arbitrage/ZeroLog) - ZeroLog is a zero-allocation .NET logging library. It provides basic logging capabilities to be used in latency-sensitive applications, where garbage collections are undesirable.
 * [AutoLoggerMessage](https://github.com/stbychkov/AutoLoggerMessage) - A source generator that automatically migrates all logging calls to high-performant `LoggerMessage` version.
+* [AuditLogLib.AspNetCore](https://github.com/Darex97/audit-log-library) - Receives user action logs from the browser over SignalR or HTTP. Comes with an npm client that keeps entries in IndexedDB while offline and sends them when the connection is back.
 
 ## Machine Learning and Data Science
 * [Infer.NET](https://dotnet.github.io/infer/) - A framework for running Bayesian inference in graphical models. It can also be used for probabilistic programming.
