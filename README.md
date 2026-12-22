@@ -807,6 +807,7 @@ metadata in media files, including video, audio, and photo formats
 * [ClosedXML](https://github.com/ClosedXML/ClosedXML) - ClosedXML makes it easier for developers to create Excel 2007/2010 files
 * [OfficeIMO](https://github.com/EvotecIt/OfficeIMO) - OfficeIMO makes it easier for developers to create/modify Word (docx) files without having Microsoft Word or Office installed
 * [NPOI](https://github.com/tonyqus/npoi) - This project is the .NET version of POI Java project at https://poi.apache.org/.
+* [Jxls.Net](https://github.com/tadatrolai/jxls-net) - A C#/.NET port of Java JXLS 3.x for declarative Excel template-based report generation powered by NPOI.
 * [EPPlus](https://github.com/EPPlusSoftware/EPPlus) - EPPlus is a .NET library that reads and writes Excel 2007/2010 files using the Open Office XML format (xlsx).
 **[Source Available]** **[Free Tier]**
 * [Open XML SDK](https://github.com/officedev/open-xml-sdk) - The Open XML SDK provides open-source libraries for working with Open XML Documents (DOCX, XLSX, and PPTX).
