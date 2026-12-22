@@ -937,7 +937,7 @@ metadata in media files, including video, audio, and photo formats
 * [TickerQ](https://github.com/Arcenox-co/TickerQ) - Lightweight, high-performance, reflection-free job scheduler for .NET with EF Core, cron/time-based execution, custom locking, and retry support.
 * [NCronJob](https://github.com/NCronJob-Dev/NCronJob) - A Job Scheduler sitting on top of IHostedService in dotnet.
 * [NaturalCron](https://github.com/hugoj0s3/NaturalCron) – Human-readable scheduling library for .NET using natural-language expressions.
-
+* [Fulow](https://github.com/Milvasoft/fulow) - Distributed job scheduler and workflow engine with a visual builder, isolated worker processes and a monitoring dashboard.
 
 ## SDK and API Clients
 
