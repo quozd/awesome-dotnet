@@ -306,6 +306,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [BenchmarkDotNet](https://github.com/dotnet/BenchmarkDotNet) - Powerful .NET library for benchmarking.
 * [Bencher](https://bencher.dev/) - Suite of continuous benchmarking tools designed to catch performance regressions in CI.
 * [NsDepCop](https://github.com/realvizu/NsDepCop) - Static code analysis tool to enforce namespace dependency rules in C# projects.
+* [AgenticArchitect.Guardrails](https://www.nuget.org/packages/AgenticArchitect.Guardrails) - Roslyn analyzer that fails dotnet build when AI-written C# breaks your layering rules (service locator outside the composition root, DateTime.Now/Random/Guid.NewGuid in Domain or Application).
 * [WebBen](https://github.com/omerfarukz/WebBen) - Is a tool for benchmarking your Hypertext Transfer Protocol (HTTP) server.
 
 ## Code Snippets
