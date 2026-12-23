@@ -654,6 +654,7 @@ the Python world. It uses the Pyro protocol to call methods on remote objects.
 * [Scrutor](https://github.com/khellang/Scrutor) - Assembly scanning extensions for Microsoft.Extensions.DependencyInjection.
 * [VS MEF](https://github.com/Microsoft/vs-mef) - Managed Extensibility Framework (MEF) implementation used by Visual Studio.
 * [Stashbox](https://github.com/z4kn4fein/stashbox) - A lightweight, portable dependency injection framework for .NET based solutions.
+* [Skanr](https://github.com/CodingGorilla/Skanr) - A C# source generator that generates Microsoft.Extensions.DependencyInjection registrations at compile time from attributes or opt-in conventions, with no reflection-based startup scanning and support for trimming and Native AOT.
 
 ## JavaScript Engines
 
