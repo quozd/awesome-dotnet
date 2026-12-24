@@ -602,6 +602,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [Consulo](https://consulo.io) - A cross-platform IDE with C# & Java support, fork of IntelliJ IDEA Community Edition
 * [vvvv](https://visualprogramming.net) A visual live-programming environment for .NET **[Free for OSS]**
 * [CSharp Analyzer by MongoDB](https://github.com/mongodb/mongo-csharp-analyzer) A free Visual Studio Extension for MongoDB users, helping translate your code into MongoDB queries
+* [Codalus IDE](https://github.com/codalus-dev/codalus-ide) - A free, open-source .NET IDE for Windows, macOS and Linux, with its own debugger, a profiler, designers and remote development.
 
 ## Image Processing
 
