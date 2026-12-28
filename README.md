@@ -226,6 +226,8 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [blazork8s](https://github.com/weibaohui/blazork8s) - k8s management ui in blazor and .NET Core.
 * [MudBlazor](https://github.com/MudBlazor/MudBlazor) - A Material Design framework for Blazor, allowing .NET developers to quickly build web apps, with extensive documentation and examples.
 
+* [Klyroo.UI](https://github.com/Klyroo/klyroo-ui) - Accessible Blazor and native .NET MAUI UI component library styled with Tailwind CSS v4, with SSR-first native overlays, runtime WCAG contrast checks, 12 locales incl. RTL, and zero Node.js dependency.
+
 ## Blockchain
 
 * [Nethermind](https://github.com/NethermindEth/nethermind) - full Ethereum client in .NET Core
