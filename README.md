@@ -718,6 +718,7 @@ the Python world. It uses the Pyro protocol to call methods on remote objects.
 * [AngouriMath](https://github.com/asc-community/AngouriMath) - An open-source symbolic/computer algebra library, made primarily for C# and F#. It covers a range of features and might be considered as an alternative to SymPy in .NET.
 * [WPF-Math](https://github.com/ForNeVeR/wpf-math) - a .NET library for rendering mathematical formulae using the LaTeX typesetting style, for the WPF framework
 * [Jodo.Numerics](https://github.com/JosephJShort/Jodo/#numerics) - Provides extra number types (such as fixed-point and non-overflowing numbers) with full support for operators, math, string-parsing etc. Extensively tested, and cross-platform compatible.
+* [InstaBids.HomeCalculators](https://github.com/instabids/home-project-calculators-dotnet) - Zero-dependency .NET 8 library of 36 residential trade geometry and material-sizing calculators plus Open Home Quote Standard (OHQS) v1 offline validators.
 
 ## Media
 
