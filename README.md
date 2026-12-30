@@ -52,7 +52,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
   * [DateTime](#datetime)
   * [Decompilation](#decompilation)
   * [Deployment](#deployment)
-  * [Desktop](#desktop)
+  * [Desktop](#desktop) * [fast2rack](https://github.com/REDTY12/fast2rack) - A lightweight, open-source Windows 11 desktop widget for tracking Reddit and X feeds, built with WPF and WebView2.
   * [DirectX](#directx)
   * [Distributed Computing](#distributed-computing)
   * [DLR](#dlr)
