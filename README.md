@@ -225,6 +225,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [Megabit.Blazorise](https://github.com/Megabit/Blazorise) - Blazorise is a component library built on top of Blazor and CSS frameworks like Bootstrap, Bulma and Material. Very easy to use.
 * [blazork8s](https://github.com/weibaohui/blazork8s) - k8s management ui in blazor and .NET Core.
 * [MudBlazor](https://github.com/MudBlazor/MudBlazor) - A Material Design framework for Blazor, allowing .NET developers to quickly build web apps, with extensive documentation and examples.
+* [Blazor.ImageEditor](https://www.nuget.org/packages/Blazor.ImageEditor) - Client-side image annotation, numbered steps, and irreversible PII redaction component for Blazor Server and WebAssembly (.NET 8/9/10).
 
 ## Blockchain
 
