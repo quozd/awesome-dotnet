@@ -1057,6 +1057,7 @@ metadata in media files, including video, audio, and photo formats
 * [FastCloner](https://github.com/lofcz/FastCloner) - Fast deep cloning library for .NET 8+. Zero-config, works out of the box.
 * [STranslate](https://github.com/ZGGSONG/STranslate) - STranslate is a ready-to-go translation ocr tool developed with WPF.
 * [BouncyHSM](https://github.com/harrison314/BouncyHsm) - A software simulator of HSM and smartcard simulator with HTML UI, REST API and PKCS#11 interface.
+* [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Windows desktop app (.NET 10, WinForms + WPF) that extracts 192 kbps MP3 audio from videos, with batch processing, failure isolation and retry, and an optional trim-before-extract editor.
 
 ## Trading
 
