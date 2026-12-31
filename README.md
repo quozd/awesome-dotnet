@@ -874,6 +874,7 @@ metadata in media files, including video, audio, and photo formats
 ## Profiler
 
 * [MiniProfiler](https://github.com/MiniProfiler/dotnet) - A simple but effective mini-profiler for ASP.NET websites
+* [click-to-handler](https://github.com/lotus0000/click-to-handler) - Click a button in your React app and see the request, the ASP.NET Core handler and the database calls it ran, then open the source line. A local tool for development.
 
 ## Protocols
 
