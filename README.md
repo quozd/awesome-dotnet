@@ -216,6 +216,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 ## Background Processing
 
 * [BusyBee](https://github.com/mikasjp/BusyBee) - Fast, in-memory background job processing for .NET apps with configurable queues, timeouts, parallelism, and built-in OpenTelemetry support.
+* [JobManagement](https://github.com/erfan-alk82/JobManagement) - Background jobs for .NET with retries, priorities, cron schedules and crash recovery. Keeps jobs in PostgreSQL or SQL Server through EF Core, or in your own storage.
 
 ## Blazor
 
