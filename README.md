@@ -416,7 +416,7 @@ To the extent possible under law, [Vitali Fokin](https://github.com/quozd) has w
 * [Vortice.Windows](https://github.com/amerkoleci/Vortice.Windows) - Cross platform .NET standard libraries for DirectX, WIC, Direct2D1, XInput, XAudio and X3DAudio
 
 ## Desktop
-
+- [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) - Free open-source Windows per-app audio routing tool: route each app's audio to a different output device. Native plugin system, automation, GPL-3.0.
 * [Sucrose Wallpaper Engine](https://github.com/Taiizor/Sucrose) - Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.
 
 ## Distributed Computing
